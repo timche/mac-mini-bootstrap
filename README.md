@@ -1,6 +1,6 @@
 # mac-mini-bootstrap
 
-Sets up a fresh Apple Silicon Mac from a private repository:
+Sets up a fresh Mac from a private repository:
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/timche/mac-mini-bootstrap/main/bootstrap.sh | bash
